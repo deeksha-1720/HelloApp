@@ -1,11 +1,15 @@
 public class HelloApp {
-    public static void main(String[] args) {
-        String name = "App!";   // default value
 
-        if (args.length > 0){
-            name = args[0];
+    public static void main(String[] args) {
+
+        if (args.length == 0) {
+            System.out.println("Hello, World!");
+            return;
         }
 
-        System.out.println("Hello, " + name + "!");
+        // Print greeting for each argument
+        for (String arg : args) {
+            System.out.println("Hello, " + arg + "!");
+        }
     }
 }
